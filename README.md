@@ -1,5 +1,7 @@
 # cayenne-price-analysis
 
+This is a shelved project (idea technically because I never started working on it), but I will return to it one day! 
+
 Automobile depreciation is something that affects nearly all cars, unless it's a Ferrari or something. 
 
 This holds true for the Porsche Cayenne, which I was lucky enough to have as my first car. Even though Porsche is a luxury brand, the depreciation of the Cayenne is especially apparent, having prices drop as low as nearly $5000 in the current market.
